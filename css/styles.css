@@ -325,6 +325,39 @@ p { margin: 0; }
   display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: var(--space-2);
 }
 
+/* ---------- Free bonus: monthly Parenting Guidance Session ---------- */
+.bonus { padding-bottom: 0; }
+.bonus-card {
+  max-width: 860px; margin: 0 auto; text-align: center;
+  background: linear-gradient(#faf7fe, #f3eefb);
+  border: 1px solid #e2d8f3; border-radius: 24px;
+  padding: 48px 56px; box-shadow: var(--shadow-card);
+}
+.bonus__tag {
+  display: inline-flex; align-items: center; gap: 8px; margin-bottom: 20px;
+  background: var(--brand); color: var(--on-brand);
+  font: 700 13px/18px var(--font-serif); letter-spacing: 0.1em;
+  padding: 8px 18px; border-radius: var(--radius-pill);
+}
+.bonus__sub { margin: 14px auto 0; max-width: 560px; font-size: 20px; line-height: 30px; font-style: italic; color: var(--brand); text-wrap: balance; }
+.bonus__body { margin: 24px auto 0; max-width: 620px; display: grid; gap: 14px; }
+.bonus-details {
+  list-style: none; margin: 32px auto 0; padding: 6px 28px; max-width: 520px; text-align: left;
+  background: var(--surface-white); border: 2px solid var(--amber); border-radius: var(--radius-lg);
+  box-shadow: 0 18px 36px -20px rgba(239, 159, 46, 0.6);
+}
+.bonus-details li {
+  display: flex; align-items: flex-start; gap: 14px; padding: 16px 0;
+  font-size: 18px; line-height: 27px; color: var(--ink-body);
+}
+.bonus-details li + li { border-top: 1px solid var(--border-warm); }
+.bonus-details strong { color: var(--ink); }
+.bonus-details__icon { flex: none; width: 28px; font-size: 22px; line-height: 27px; text-align: center; }
+.bonus__close { margin-top: 28px; font-size: 19px; line-height: 29px; color: var(--ink); }
+.bonus .cta-block { margin-top: 24px; }
+.bonus .btn--accent { text-align: center; }
+.nowrap { white-space: nowrap; }
+
 /* ---------- Testimonials: Amazon review screenshots on the night gradient ---------- */
 .reviews { position: relative; overflow: hidden; isolation: isolate; }
 .reviews::before {
@@ -734,6 +767,18 @@ p { margin: 0; }
   .site-header .btn--sm { transition: opacity .2s ease, visibility .2s; }
   .has-buy-bar .site-header .btn--sm { opacity: 0; visibility: hidden; }
   .cta-block .btn--accent { width: 100%; max-width: 380px; }
+
+  .bonus-card { padding: 32px 20px; border-radius: 20px; }
+  .bonus__tag { font-size: 12px; padding: 7px 14px; letter-spacing: 0.08em; }
+  .bonus__sub { font-size: 18px; line-height: 27px; }
+  .bonus__body { text-align: left; }
+  .bonus-details { padding: 4px 16px; }
+  .bonus-details li { gap: 12px; padding: 14px 0; font-size: 17px; line-height: 26px; }
+  .bonus-details li > span:last-child { text-wrap: balance; }
+  .bonus-details strong { display: block; }
+  .bonus-details__icon { width: 24px; font-size: 20px; line-height: 26px; }
+  .bonus__close { font-size: 18px; line-height: 27px; }
+  .bonus .cta-block .btn--accent { max-width: none; padding-left: 20px; gap: 10px; }
 }
 
 @media (max-width: 360px) {
